@@ -1,0 +1,1158 @@
+.storm {
+  display: grid;
+  grid-template-columns: 0.94fr 1.06fr;
+  align-items: center;
+  gap: clamp(28px, 4vw, 64px);
+  padding: clamp(36px, 4.5vw, 72px) clamp(16px, 5vw, 72px);
+  max-width: 1480px;
+  margin: 0 auto;
+}
+
+.light .storm {
+  background: radial-gradient(ellipse at 0% 100%, rgba(255, 214, 189, 0.38), transparent 55%);
+}
+
+.storm h1 {
+  font-size: clamp(44px, 5.2vw, 92px);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+  margin: 20px 0;
+}
+
+.storm em {
+  font-style: italic;
+  font-family: Georgia, serif;
+  font-weight: 400;
+  color: var(--mint);
+  letter-spacing: -0.04em;
+}
+
+.storm p {
+  font-size: clamp(16px, 1.25vw, 19px);
+  color: var(--muted);
+  max-width: 44ch;
+  margin: 0 0 28px;
+  line-height: 1.6;
+}
+
+.storm .primary {
+  padding: 14px 22px;
+  gap: 18px;
+  margin-bottom: 12px;
+  font-size: 15px;
+  border-radius: var(--radius-md);
+}
+
+.storm .tourLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--mint);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  margin: 10px 0 18px;
+}
+
+.atlas {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.atlas > .between {
+  order: -5;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.atlas .between,
+.atlas label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 16px 20px;
+  font-weight: 600;
+  border-bottom: 1px solid var(--line);
+}
+
+.atlas label {
+  border-bottom: 0;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+
+.atlas strong,
+.atlas small,
+.mapBar small {
+  color: var(--mint);
+}
+
+.atlas input {
+  width: 100%;
+  accent-color: var(--accent);
+  padding: 0;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+.scene {
+  height: clamp(340px, 50vh, 620px);
+  position: relative;
+}
+
+.scene .heroMap {
+  inset: 0;
+  z-index: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 1;
+  min-height: 0;
+}
+
+.scene .heroMap:after {
+  display: none;
+}
+
+.guide,
+.mapBar,
+.sequencer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+
+.sequencer {
+  border-bottom: 0;
+  border-top: 1px solid var(--line);
+}
+
+nav.row {
+  gap: 4px;
+}
+
+nav.row button {
+  padding: 7px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+nav.row button:hover:not(:disabled) {
+  color: var(--text);
+  background: var(--bg-subtle);
+}
+
+nav.row button.on {
+  background: var(--mint-soft);
+  border-color: color-mix(in srgb, var(--mint) 35%, transparent);
+  color: var(--mint);
+}
+
+.workspace {
+  flex-direction: row-reverse;
+  height: calc(100dvh - 56px);
+  overflow: hidden;
+  padding: 14px;
+  gap: 14px;
+}
+
+.canvasArea,
+.maps,
+.maps > div {
+  display: flex;
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+}
+
+.canvasArea {
+  flex-direction: column;
+}
+
+.maps > div > span {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  z-index: 1;
+  background: rgba(8, 21, 33, 0.88);
+  backdrop-filter: blur(6px);
+  color: #f4f7fa;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 12px;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.mapBar small {
+  margin-right: auto;
+}
+
+.lab summary {
+  cursor: pointer;
+  color: var(--mint);
+  font-weight: 600;
+  font-size: 14px;
+  padding: 6px 0;
+}
+
+.lab .filters {
+  grid-template-columns: 1fr 1fr;
+}
+
+.lab label {
+  font-size: 13px;
+}
+
+.lab table {
+  width: 100%;
+  font-size: 13px;
+  text-align: right;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.lab td,
+.lab th {
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--line);
+}
+
+.lab th {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.lab td:first-child,
+.lab th:first-child {
+  text-align: left;
+  font-weight: 600;
+}
+
+.lab tr.on td {
+  background: var(--mint-soft);
+  color: var(--mint);
+}
+
+.tableWrap {
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--panel);
+}
+
+.field {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+  line-height: 1.55;
+}
+
+.field summary {
+  cursor: pointer;
+  color: var(--mint);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.field a,
+.maptag a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.field a {
+  color: var(--mint);
+  padding: 6px 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.identity {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 18ch;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--line);
+}
+
+.overviewLinks {
+  display: flex;
+  gap: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.overviewLinks a:hover,
+.workflow a:hover {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.workflow {
+  padding: clamp(40px, 5vw, 76px) clamp(16px, 5vw, 72px);
+  background: var(--panel);
+  border-top: 1px solid var(--line);
+  scroll-margin: 64px;
+}
+
+.workflow h2 {
+  font-size: clamp(28px, 3.2vw, 52px);
+  letter-spacing: -0.04em;
+  margin: 14px 0 36px;
+  line-height: 1.08;
+}
+
+.workflow h3 {
+  font-size: 20px;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+  margin: 16px 0 8px;
+}
+
+.workflow p {
+  color: var(--muted);
+  line-height: 1.6;
+  max-width: 72ch;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(16px, 2.2vw, 32px);
+}
+
+.steps article {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.steps svg {
+  color: var(--mint);
+  width: 24px;
+  height: 24px;
+}
+
+.steps small {
+  text-transform: uppercase;
+  font: 600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: 0.08em;
+}
+
+.tour {
+  margin: 28px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+}
+
+.light .tour,
+.light .voiceBox {
+  background: #fdf6f2;
+  border-color: #f0dfd5;
+}
+
+.tour strong {
+  font-size: 18px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+#sources {
+  padding: 28px 0 8px;
+  margin-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+#sources .row {
+  margin-top: 14px;
+  color: var(--mint);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.report fieldset {
+  border: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.voiceBox {
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+
+.voiceBox select {
+  width: auto;
+  flex: 1;
+  margin-top: 0;
+}
+
+.report .check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--text);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.report input[type="checkbox"] {
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  accent-color: var(--mint);
+}
+
+.report input[type="file"] {
+  overflow: hidden;
+}
+
+.reportStatus:not(:empty) {
+  position: sticky;
+  bottom: 4px;
+  order: -1;
+  top: 0;
+  padding: 12px 14px;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+  font-size: 14px;
+  font-weight: 500;
+  z-index: 2;
+}
+
+.coords,
+.photoStrip {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.photoStrip:empty {
+  display: none;
+}
+
+.photoStrip button {
+  position: relative;
+  padding: 0;
+  background: #102234;
+  color: white;
+  overflow: hidden;
+  font-size: 18px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+}
+
+.photoStrip button img {
+  width: 78%;
+  height: 82px;
+  object-fit: cover;
+}
+
+.skyAlerts {
+  background: transparent;
+  padding: 0;
+  border-bottom: 0;
+  flex-wrap: nowrap;
+  gap: 4px;
+}
+
+.skyAlerts input[type="range"] {
+  width: 58px;
+  accent-color: #ffffff;
+}
+
+.skyAlerts button {
+  font-size: 12.5px;
+  padding: 4px 8px;
+  min-height: 30px;
+  white-space: nowrap;
+  color: #d6e4ef;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.skyAlerts button:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.skyAlerts .skyToast {
+  position: fixed;
+  z-index: 600;
+  bottom: 18px;
+  right: 18px;
+  max-width: 90vw;
+  background: #0f3a39;
+  color: white;
+  border-left: 5px solid #ffb895;
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+}
+
+.roleBar,
+.roleTabs,
+.roleHint,
+.roleEnd {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.roleBar {
+  padding: 8px clamp(12px, 2.5vw, 32px);
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.roleBar button,
+.roleBar small {
+  font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.roleTabs {
+  border-radius: 10px;
+  gap: 3px;
+  padding: 3px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+}
+
+.roleTabs button {
+  justify-content: center;
+  text-align: center;
+  font-size: 13.5px;
+  min-height: 34px;
+  padding: 6px 14px;
+  font-weight: 600;
+  border-radius: 7px;
+  color: var(--muted);
+}
+
+.roleTabs button[aria-pressed="true"] {
+  background: #0b6e65;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(11, 110, 101, 0.25);
+}
+
+main:not(.light) .roleTabs button[aria-pressed="true"] {
+  background: #7ce2cc;
+  color: #0b2429;
+}
+
+.roleHint button,
+.roleEnd button {
+  font-weight: 600;
+  color: var(--mint);
+  padding: 5px 9px;
+  font-size: 13px;
+}
+
+.roleHint small,
+.roleEnd small {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+}
+
+.roleEnd button {
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+
+@media (max-width: 1120px) {
+  .roleHint {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .roleBar {
+    gap: 6px;
+  }
+}
+
+@media (max-width: 960px) {
+  .storm {
+    grid-template-columns: 1fr;
+    padding: 28px 5%;
+    gap: 24px;
+  }
+  .scene {
+    height: 320px;
+  }
+  .workspace {
+    height: auto;
+    overflow: visible;
+    flex-direction: column-reverse;
+    padding: 12px;
+    gap: 12px;
+  }
+  .workspace .twin {
+    height: 280px;
+    min-height: 280px;
+    flex: auto;
+  }
+  .workspace aside {
+    width: 100%;
+    overflow: visible;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+  .maps.double {
+    flex-direction: column;
+  }
+  .steps {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .tour {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 740px) {
+  .overviewLinks {
+    display: none;
+  }
+  .workflow {
+    padding: 36px 5%;
+  }
+  .steps {
+    grid-template-columns: 1fr;
+  }
+  .tour {
+    padding: 18px;
+  }
+  .atlas {
+    display: flex;
+    flex-direction: column;
+  }
+  .atlas label {
+    order: -1;
+    padding: 13px 16px;
+    border-top: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .atlas .between {
+    padding: 10px 16px;
+  }
+  .voiceBox {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 650px) {
+  .roleBar {
+    padding: 8px 12px;
+  }
+  .roleTabs {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1.55fr;
+  }
+  .roleTabs button {
+    padding: 6px 2px;
+    font-size: 12.5px;
+  }
+  .roleEnd small,
+  .roleHint small {
+    display: none;
+  }
+  .roleHint {
+    width: auto;
+    order: 2;
+  }
+  .roleEnd {
+    order: 3;
+  }
+}
+@media (max-width: 365px) {
+  header .outline svg,
+  .storm .row svg {
+    display: none;
+  }
+  .brand {
+    font-size: 12px;
+  }
+}
+
+button:focus-visible {
+  outline: 3px solid var(--mint);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  button:enabled {
+    transition:
+      scale 0.14s ease,
+      background-color 0.16s ease,
+      border-color 0.16s ease,
+      color 0.16s ease;
+  }
+  button:enabled:active {
+    scale: 0.97;
+  }
+  .pressPulse {
+    position: fixed;
+    z-index: 2147483646;
+    pointer-events: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 1.5px solid #ffab80;
+    background: #ffd9be66;
+    animation: pressWave 0.38s ease-out both;
+  }
+}
+@keyframes pressWave {
+  from {
+    transform: translate(-50%, -50%) scale(0.25);
+  }
+  to {
+    transform: translate(-50%, -50%) scale(2.4);
+    opacity: 0;
+  }
+}
+
+/* Task-first navigation and the public storm comparison */
+.overviewLinks {
+  align-items: center;
+}
+.storm {
+  padding-block: clamp(28px, 3.6vw, 64px);
+  gap: 4vw;
+  grid-template-columns: 0.92fr 1.08fr;
+}
+.storm h1 {
+  font-size: clamp(44px, 4.85vw, 98px);
+  line-height: 1.06;
+  margin: 20px 0;
+}
+.storm p {
+  margin-bottom: 22px;
+  max-width: 46ch;
+}
+.storm .leadActions button {
+  margin: 0;
+  min-height: 48px;
+  padding: 13px 21px;
+}
+.quickStart {
+  margin: 26px 0 16px;
+  max-width: 510px;
+}
+.quickStart > strong,
+.quickStart button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.quickStart > strong {
+  font-size: 16px;
+  padding-bottom: 9px;
+}
+.quickStart small {
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 14px;
+}
+.quickStart button {
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  padding: 12px 2px;
+  gap: 10px;
+}
+.quickStart button small {
+  margin-left: auto;
+}
+.quickStart svg,
+.toolGroups svg {
+  color: var(--mint);
+}
+.storm .scene {
+  height: clamp(270px, 39vh, 490px);
+}
+.stormChoice {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 0 18px 16px;
+  order: -3;
+}
+.stormChoice button {
+  border: 1px solid var(--line);
+  padding: 10px 14px;
+  display: grid;
+  gap: 2px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.stormChoice button[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--mint) 9%, var(--panel));
+  border-color: var(--mint);
+  box-shadow: inset 0 0 0 1px var(--mint);
+}
+.stormChoice strong {
+  font-size: 24px;
+  line-height: 1.17;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+.stormChoice button:first-child strong,
+.stormChoice button:first-child small {
+  color: var(--accent);
+}
+.stormChoice small {
+  font-size: 14px;
+  letter-spacing: 0;
+}
+.stormReadout {
+  display: grid;
+  gap: 3px;
+  padding: 14px 21px;
+  border-top: 1px solid var(--line);
+  background: color-mix(in srgb, var(--mint) 4%, var(--panel));
+  font-size: 16px;
+}
+.stormReadout small {
+  font-size: 14px;
+  color: var(--muted);
+}
+.taskHint {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  padding: 10px 2.7%;
+  font-size: 15px;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+}
+.taskHint strong {
+  color: var(--mint);
+  white-space: nowrap;
+}
+.opPurpose {
+  color: var(--muted);
+  font-size: 15px;
+  max-width: 65ch;
+  margin: 6px 0;
+}
+.toolTrigger {
+  color: var(--mint);
+  border: 1px solid var(--line);
+  margin-left: 4px;
+}
+.toolDialog {
+  width: min(940px, 94vw);
+  max-height: 88dvh;
+  overflow: auto;
+  margin: auto;
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overscroll-behavior: contain;
+  box-shadow: 0 30px 100px #061e2c44;
+}
+.toolDialog::backdrop {
+  background: #061825a8;
+}
+body:has(.toolDialog[open]) {
+  overflow: hidden;
+}
+.toolBody {
+  padding: clamp(16px, 3vw, 32px);
+}
+.toolDialog h2 {
+  font-size: 28px;
+  margin: 0;
+}
+.toolSearch {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  border-radius: 12px;
+  margin: 15px 0;
+}
+.toolSearch input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: 0;
+  font-size: 16px;
+  padding: 12px 0;
+}
+.toolGroups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 32px;
+}
+.toolGroups h3 {
+  color: var(--mint);
+  font-weight: 650;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+}
+.toolGroups button {
+  width: 100%;
+  padding: 10px 6px;
+  justify-content: space-between;
+}
+.toolGroups small {
+  display: block;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 400;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.toolGroups button[aria-current] {
+  background: var(--bg);
+}
+main .skyAlerts input[type="range"] {
+  width: 105px;
+  max-width: 25vw;
+  flex: none;
+}
+@media (max-width: 1050px) {
+  .overviewLinks {
+    gap: 10px;
+  }
+  .overviewLinks button {
+    display: none;
+  }
+}
+@media (max-width: 960px) {
+  .storm {
+    grid-template-columns: 1fr;
+  }
+  .quickStart {
+    max-width: none;
+  }
+  .storm h1 {
+    font-size: clamp(37px, 9.5vw, 66px);
+  }
+}
+@media (max-width: 740px) {
+  .storm {
+    gap: 22px;
+    padding: 26px 5%;
+  }
+  .storm .leadActions {
+    gap: 8px;
+  }
+  .storm .leadActions button {
+    font-size: 14px;
+    padding: 10px 12px;
+    gap: 6px;
+  }
+  .quickStart button small {
+    font-size: 13px;
+  }
+  .quickStart button {
+    gap: 6px;
+    font-size: 14px;
+  }
+  .stormChoice {
+    padding: 0 12px 12px;
+    gap: 6px;
+  }
+  .stormChoice button {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+  .stormChoice strong {
+    font-size: 22px;
+  }
+  .stormReadout {
+    padding: 12px;
+  }
+  .storm .scene {
+    height: 255px;
+  }
+  .toolGroups {
+    grid-template-columns: 1fr;
+  }
+  .taskHint {
+    display: grid;
+    gap: 2px;
+    font-size: 14px;
+    padding: 10px 16px;
+  }
+  nav.row button {
+    padding: 9px 7px;
+    font-size: 14px;
+  }
+}
+.stormChoice strong small {
+  display: inline;
+}
+@media (max-width: 840px) {
+  main nav.row {
+    flex-wrap: wrap;
+    white-space: normal;
+    overflow: visible;
+    padding: 6px 10px;
+    gap: 3px;
+  }
+  main nav.row > small {
+    display: none;
+  }
+  main nav.row > button {
+    font-size: 14px;
+    padding: 8px 7px;
+    gap: 5px;
+  }
+  main nav.row .toolTrigger {
+    margin-left: 0;
+  }
+  main .ops .opTabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    white-space: normal;
+    gap: 4px;
+    overflow: visible;
+    padding: 0;
+  }
+  main .ops .opTabs button {
+    font-size: 13px;
+    gap: 5px;
+    white-space: normal;
+    padding: 8px;
+    line-height: 1.25;
+  }
+  main .skyAlerts input[type="range"] {
+    width: 64px;
+  }
+  main .skyAlerts button {
+    font-size: 13px;
+    gap: 5px;
+  }
+}
+@media (max-width: 520px) {
+  main nav.row > button.toolTrigger {
+    order: -2;
+  }
+  main nav.row > button[aria-label="Toggle panel"] {
+    order: -3;
+  }
+  main .skyAlerts {
+    gap: 3px;
+  }
+  .quickStart button small {
+    max-width: 52%;
+    text-align: right;
+  }
+}
+.stormPreset {
+  color: var(--mint);
+  font-size: 14px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 8px 14px;
+}
+.stormChoice .hospitalCount {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--text);
+}
+.storm .scene {
+  height: clamp(240px, 35vh, 440px);
+}
+.storm .atlas > .between {
+  padding: 12px 18px;
+}
+@media (max-width: 520px) {
+  .storm .atlas > .between {
+    padding: 12px;
+    font-size: 14px;
+  }
+  .stormPreset {
+    font-size: 13px;
+    padding: 7px;
+    gap: 4px;
+  }
+  .stormChoice .hospitalCount {
+    font-size: 13px;
+  }
+  .stormPreset svg {
+    display: none;
+  }
+}
+.toolDialog:has(.toolSearch input:focus) {
+  scroll-padding-top: 8px;
+}
+.toolDialog {
+  height: min(750px, 88dvh);
+}
+.toolBody > .between {
+  position: sticky;
+  top: 0;
+  background: var(--panel);
+  z-index: 1;
+}
+@media (max-width: 740px) {
+  .roleHint:not(:has(button)) small {
+    display: block;
+    max-width: 60vw;
+    font-size: 12px;
+  }
+  main:has(.ops) nav.row > button[aria-label="Toggle panel"] {
+    display: none;
+  }
+  main:has(.ops) nav.row > button[aria-label="Refresh"] {
+    margin-left: auto;
+  }
+}
+
+@media print {
+  .workspace {
+    height: auto;
+  }
+}

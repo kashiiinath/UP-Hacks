@@ -1,0 +1,8 @@
+*
+!*.py
+!schema.sql
+!operations.sql
+!requirements.txt
+!Dockerfile
+
+!kanpur.json.gz

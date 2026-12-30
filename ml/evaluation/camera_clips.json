@@ -1,0 +1,72 @@
+[
+  {
+    "clip": "Garbage",
+    "samples": 18,
+    "objects": {
+      "Waste": 18
+    },
+    "materials": {
+      "Uncertain": 18
+    },
+    "episodes": 1,
+    "mean_ms": 105.1
+  },
+  {
+    "clip": "Illegal Dumping Stringer Reel",
+    "samples": 60,
+    "objects": {
+      "Waste": 36,
+      "Person": 6
+    },
+    "materials": {
+      "Uncertain": 21,
+      "Wet waste": 9,
+      "Dry waste": 5,
+      "Paper": 1
+    },
+    "episodes": 6,
+    "mean_ms": 90.4
+  },
+  {
+    "clip": "Street traffic",
+    "samples": 2,
+    "objects": {
+      "Bus": 6,
+      "Truck": 1,
+      "Person": 2
+    },
+    "materials": {},
+    "episodes": 0,
+    "mean_ms": 84.0
+  },
+  {
+    "clip": "Water flowing down a drain",
+    "samples": 11,
+    "objects": {},
+    "materials": {},
+    "episodes": 0,
+    "mean_ms": 68.0
+  },
+  {
+    "clip": "Flood on the street",
+    "samples": 13,
+    "objects": {
+      "Bus": 4,
+      "Car": 1
+    },
+    "materials": {},
+    "episodes": 0,
+    "mean_ms": 89.0
+  },
+  {
+    "clip": "Truck lifts trash bin",
+    "samples": 6,
+    "objects": {
+      "Truck": 9,
+      "Car": 12
+    },
+    "materials": {},
+    "episodes": 0,
+    "mean_ms": 86.8
+  }
+]

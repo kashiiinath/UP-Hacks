@@ -1,0 +1,1 @@
+See [Kanpur datasets, licenses and limitations](../docs/DATA_PROVENANCE.md). Generated files are apps/web/public/kanpur.json and services/api/kanpur.json.gz. Rebuild both with scripts/kanpur.py --refresh.
